@@ -24,7 +24,6 @@ async function main() {
   const address = await greeter.getAddress();
   console.log(`Greeter deployed to: ${address}`);
 
-  // Interact with the contract
   const contract = new ethers.Contract(address, artifact.abi, wallet);
   const greeting = await contract.greet();
   console.log(`Calling greet() returned: "${greeting}"`);

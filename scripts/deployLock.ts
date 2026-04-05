@@ -11,7 +11,6 @@ async function main() {
   const provider = new ethers.JsonRpcProvider(process.env.SEPOLIA_RPC_URL);
   const wallet = new ethers.Wallet(process.env.PRIVATE_KEY!, provider);
 
-  // We need the ABI and bytecode. Let's read it from the artifacts.
   const fs = await import("fs");
   const path = await import("path");
   const artifactPath = path.resolve("./artifacts/contracts/Lock.sol/Lock.json");
