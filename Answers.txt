@@ -1,0 +1,2 @@
+Deploying contract with account: 0xA445b667bff6727cEf477013829284896C6979A1
+MyToken deployed to: 0x25a36e820Dc765FD9A222B26f75A6fd173c2152F
