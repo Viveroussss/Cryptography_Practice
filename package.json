@@ -4,7 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "hardhat test",
+    "deploy:proxy": "hardhat run scripts/deployProxy.js",
+    "upgrade:v2": "hardhat run scripts/upgradeToV2.js",
+    "interact:proxy": "hardhat run scripts/interactProxy.js"
   },
   "repository": {
     "type": "git",
@@ -37,6 +40,7 @@
   },
   "dependencies": {
     "@openzeppelin/contracts": "^5.6.1",
+    "@openzeppelin/contracts-upgradeable": "^5.6.1",
     "dotenv": "^17.4.1"
   }
 }
