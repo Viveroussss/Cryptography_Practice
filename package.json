@@ -6,8 +6,10 @@
   "scripts": {
     "test": "hardhat test",
     "deploy:proxy": "hardhat run scripts/deployProxy.js",
+    "deploy:multisig": "hardhat run scripts/deployMultiSig.js",
     "upgrade:v2": "hardhat run scripts/upgradeToV2.js",
-    "interact:proxy": "hardhat run scripts/interactProxy.js"
+    "interact:proxy": "hardhat run scripts/interactProxy.js",
+    "interact:multisig": "hardhat run scripts/interactMultiSig.js"
   },
   "repository": {
     "type": "git",
