@@ -1,0 +1,23 @@
+{
+  "name": "Ember Rogue",
+  "description": "Stealth striker leaving sparks in the dark.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/characters/06.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Orange"
+    },
+    {
+      "trait_type": "speed",
+      "value": 90
+    },
+    {
+      "trait_type": "strength",
+      "value": 61
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

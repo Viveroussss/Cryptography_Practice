@@ -1,0 +1,23 @@
+{
+  "name": "Rose Duelist",
+  "description": "Elegant fencer with petal-shaped blades.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/characters/09.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Pink"
+    },
+    {
+      "trait_type": "speed",
+      "value": 78
+    },
+    {
+      "trait_type": "strength",
+      "value": 65
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Rare"
+    }
+  ]
+}

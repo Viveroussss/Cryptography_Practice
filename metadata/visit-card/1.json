@@ -1,0 +1,23 @@
+{
+  "name": "Student Visit Card #1",
+  "description": "Soulbound visit card for campus access. Non-transferable after mint.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/visit-card.png",
+  "attributes": [
+    {
+      "trait_type": "studentName",
+      "value": "Jane Doe"
+    },
+    {
+      "trait_type": "studentID",
+      "value": "S12345"
+    },
+    {
+      "trait_type": "course",
+      "value": "Cryptography"
+    },
+    {
+      "trait_type": "year",
+      "value": "2026"
+    }
+  ]
+}

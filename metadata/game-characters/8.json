@@ -1,0 +1,23 @@
+{
+  "name": "Jade Monk",
+  "description": "Balanced martial artist of the high peaks.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/characters/08.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Teal"
+    },
+    {
+      "trait_type": "speed",
+      "value": 67
+    },
+    {
+      "trait_type": "strength",
+      "value": 68
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Common"
+    }
+  ]
+}

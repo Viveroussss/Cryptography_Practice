@@ -1,0 +1,23 @@
+{
+  "name": "Tide Caster",
+  "description": "Aquatic mage controlling tidal waves.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/characters/04.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Cyan"
+    },
+    {
+      "trait_type": "speed",
+      "value": 63
+    },
+    {
+      "trait_type": "strength",
+      "value": 70
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Rare"
+    }
+  ]
+}

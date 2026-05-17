@@ -1,0 +1,23 @@
+{
+  "name": "Sun Scout",
+  "description": "Fast recon specialist with golden armor.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/characters/02.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Gold"
+    },
+    {
+      "trait_type": "speed",
+      "value": 95
+    },
+    {
+      "trait_type": "strength",
+      "value": 54
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

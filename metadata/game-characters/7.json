@@ -1,0 +1,23 @@
+{
+  "name": "Storm Rider",
+  "description": "Lightning-mounted cavalry captain.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/characters/07.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Violet"
+    },
+    {
+      "trait_type": "speed",
+      "value": 85
+    },
+    {
+      "trait_type": "strength",
+      "value": 76
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Epic"
+    }
+  ]
+}

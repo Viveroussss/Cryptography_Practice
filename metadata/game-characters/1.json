@@ -1,0 +1,23 @@
+{
+  "name": "Blaze Knight",
+  "description": "A fiery warrior from the Ember Realm.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/characters/01.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Red"
+    },
+    {
+      "trait_type": "speed",
+      "value": 72
+    },
+    {
+      "trait_type": "strength",
+      "value": 88
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Rare"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Iron Sentinel",
+  "description": "Heavy tank forged in the undercity.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/characters/10.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Gray"
+    },
+    {
+      "trait_type": "speed",
+      "value": 35
+    },
+    {
+      "trait_type": "strength",
+      "value": 98
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Legendary"
+    }
+  ]
+}

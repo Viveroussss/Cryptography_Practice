@@ -1,0 +1,23 @@
+{
+  "name": "Void Weaver",
+  "description": "Shadow arcanist bending space.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/characters/05.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Purple"
+    },
+    {
+      "trait_type": "speed",
+      "value": 58
+    },
+    {
+      "trait_type": "strength",
+      "value": 82
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Legendary"
+    }
+  ]
+}

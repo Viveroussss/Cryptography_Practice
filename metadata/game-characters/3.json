@@ -1,0 +1,23 @@
+{
+  "name": "Moss Guardian",
+  "description": "Forest defender with regenerating bark shield.",
+  "image": "ipfs://bafybeifxc5hrt525ridnaahf2usrbh2s5cegr6vdna7zfsm2t4kssvp3ve/characters/03.png",
+  "attributes": [
+    {
+      "trait_type": "color",
+      "value": "Green"
+    },
+    {
+      "trait_type": "speed",
+      "value": 48
+    },
+    {
+      "trait_type": "strength",
+      "value": 91
+    },
+    {
+      "trait_type": "rarity",
+      "value": "Epic"
+    }
+  ]
+}
